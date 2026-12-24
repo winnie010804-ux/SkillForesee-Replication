@@ -1,0 +1,34 @@
+\documentclass[border=2pt]{standalone}
+\usepackage{tikz,fontawesome5,fontspec}
+\usetikzlibrary{arrows.meta}
+\setmainfont[BoldFont=texgyretermes-bold.otf]{texgyretermes-regular.otf}
+\begin{document}
+\begin{tikzpicture}[x=1mm,y=1mm,font=\fontsize{8.5}{9.3}\selectfont,inner sep=1pt,align=center,flow/.style={-{Stealth[length=1.65mm]},semithick},box/.style={draw,rounded corners=1.2pt,minimum height=8mm,minimum width=34mm}]
+\node at (8,72) {\fontsize{24}{25}\selectfont\faGithub};
+\node[anchor=west] at (15,72) {\textbf{GitHub repositories}\\Skill revision histories};
+\draw[flow] (45,72)--(52,72);
+\draw (54,74)--(80,74);
+\foreach \x in {54,80} \draw[fill=white] (\x,74) circle (.85);
+\node at (56,69.5) {Parent commit};
+\node at (77,69.5) {Fix commit};
+\draw[flow] (67,67)--(67,62);
+\node[box] at (67,58) {\textbf{Compare versions}\\Instructions and files};
+\node[box] at (18,58) {\textbf{Trace the failure}\\Infer the likely cause};
+\draw[flow] (50,58)--(35,58);
+\draw (18,54)--(18,50)--(67,50);
+\foreach \x/\a in {18/A,67/B}{
+\draw[flow] (\x,50)--(\x,46);
+\node[box] at (\x,42) {\faUser[regular]\quad Annotator \a};
+\draw[flow] (\x,38)--(\x,34)--(42.5,34)--(42.5,31);}
+\node[box] at (42.5,27) {\textbf{Compare labels}};
+\draw[flow] (25.5,27)--(18,27)--(18,15);
+\draw[flow] (59.5,27)--(67,27)--(67,15);
+\node[fill=white] at (18,21) {Agreement};
+\node[fill=white] at (67,21) {Disagreement};
+\node[box] at (18,11) {Retain shared labels};
+\node[box] at (67,11) {Adjudicate differences};
+\draw (18,7)--(18,4)--(67,4)--(67,7);
+\draw[flow] (42.5,4)--(42.5,0);
+\node[draw,rounded corners=1.2pt,minimum width=83mm,minimum height=10mm] at (42.5,-5) {\textbf{Group confirmed defects by the constraint violated}\\867 confirmed records from 1,231 candidates};
+\end{tikzpicture}
+\end{document}

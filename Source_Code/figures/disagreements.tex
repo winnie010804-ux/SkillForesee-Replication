@@ -1,0 +1,48 @@
+\documentclass[border=1pt]{standalone}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta}
+\usepackage{fontspec}\setmainfont[BoldFont=texgyretermes-bold.otf]{texgyretermes-regular.otf}
+\begin{document}
+\begin{tikzpicture}[x=1mm,y=1mm,font=\fontsize{8}{9}\selectfont,inner sep=.5pt,>=Stealth]
+\path (0,0) (86,0);
+\node[anchor=east,] at (21,55) {T1 Structure};
+\node[anchor=east,rotate=42] at (26,2) {T1 Structure};
+\node[anchor=east,] at (21,47) {T2 Resources};
+\node[anchor=east,rotate=42] at (34,2) {T2 Resources};
+\node[anchor=east,] at (21,39) {T3 Interfaces};
+\node[anchor=east,rotate=42] at (42,2) {T3 Interfaces};
+\node[anchor=east,] at (21,31) {T4 Workflow};
+\node[anchor=east,rotate=42] at (50,2) {T4 Workflow};
+\node[anchor=east,] at (21,23) {T5 Claims};
+\node[anchor=east,rotate=42] at (58,2) {T5 Claims};
+\node[anchor=east,] at (21,15) {T6 Discovery};
+\node[anchor=east,rotate=42] at (66,2) {T6 Discovery};
+\node[anchor=east,] at (21,7) {T7 Permissions};
+\node[anchor=east,rotate=42] at (74,2) {T7 Permissions};
+\definecolor{c}{HTML}{DFE6F0}\fill[c] (30,51) rectangle ++(8,8);\node[anchor=center,black] at (34,55) {5};
+\definecolor{c}{HTML}{597ED1}\fill[c] (38,51) rectangle ++(8,8);\node[anchor=center,white] at (42,55) {1};
+\definecolor{c}{HTML}{F3E1D9}\fill[c] (46,51) rectangle ++(8,8);\node[anchor=center,black] at (50,55) {6};
+\definecolor{c}{HTML}{3759AB}\fill[c] (54,51) rectangle ++(8,8);\node[anchor=center,white] at (58,55) {0};
+\definecolor{c}{HTML}{F59C7D}\fill[c] (62,51) rectangle ++(8,8);\node[anchor=center,black] at (66,55) {8};
+\definecolor{c}{HTML}{C4D7F3}\fill[c] (70,51) rectangle ++(8,8);\node[anchor=center,black] at (74,55) {4};
+\definecolor{c}{HTML}{CB3A37}\fill[c] (38,43) rectangle ++(8,8);\node[anchor=center,white] at (42,47) {10};
+\definecolor{c}{HTML}{C4D7F3}\fill[c] (46,43) rectangle ++(8,8);\node[anchor=center,black] at (50,47) {4};
+\definecolor{c}{HTML}{3759AB}\fill[c] (54,43) rectangle ++(8,8);\node[anchor=center,white] at (58,47) {0};
+\definecolor{c}{HTML}{3759AB}\fill[c] (62,43) rectangle ++(8,8);\node[anchor=center,white] at (66,47) {0};
+\definecolor{c}{HTML}{A4C2F2}\fill[c] (70,43) rectangle ++(8,8);\node[anchor=center,black] at (74,47) {3};
+\definecolor{c}{HTML}{A30628}\fill[c] (46,35) rectangle ++(8,8);\node[anchor=center,white] at (50,39) {11};
+\definecolor{c}{HTML}{FAC6AB}\fill[c] (54,35) rectangle ++(8,8);\node[anchor=center,black] at (58,39) {7};
+\definecolor{c}{HTML}{80A3E4}\fill[c] (62,35) rectangle ++(8,8);\node[anchor=center,black] at (66,39) {2};
+\definecolor{c}{HTML}{80A3E4}\fill[c] (70,35) rectangle ++(8,8);\node[anchor=center,black] at (74,39) {2};
+\definecolor{c}{HTML}{DFE6F0}\fill[c] (54,27) rectangle ++(8,8);\node[anchor=center,black] at (58,31) {5};
+\definecolor{c}{HTML}{3759AB}\fill[c] (62,27) rectangle ++(8,8);\node[anchor=center,white] at (66,31) {0};
+\definecolor{c}{HTML}{FAC6AB}\fill[c] (70,27) rectangle ++(8,8);\node[anchor=center,black] at (74,31) {7};
+\definecolor{c}{HTML}{DFE6F0}\fill[c] (62,19) rectangle ++(8,8);\node[anchor=center,black] at (66,23) {5};
+\definecolor{c}{HTML}{80A3E4}\fill[c] (70,19) rectangle ++(8,8);\node[anchor=center,black] at (74,23) {2};
+\definecolor{c}{HTML}{3759AB}\fill[c] (70,11) rectangle ++(8,8);\node[anchor=center,white] at (74,15) {0};
+\draw (22,3) rectangle (78,59);\definecolor{c}{HTML}{3759AB}\fill[c] (80,3.0) rectangle ++(2,4.69);\node[anchor=west,] at (83,5.3) {0};
+\definecolor{c}{HTML}{597ED1}\fill[c] (80,7.666666666666667) rectangle ++(2,4.69);\definecolor{c}{HTML}{80A3E4}\fill[c] (80,12.333333333333334) rectangle ++(2,4.69);\definecolor{c}{HTML}{A4C2F2}\fill[c] (80,17.0) rectangle ++(2,4.69);\node[anchor=west,] at (83,19.3) {3};
+\definecolor{c}{HTML}{C4D7F3}\fill[c] (80,21.666666666666668) rectangle ++(2,4.69);\definecolor{c}{HTML}{DFE6F0}\fill[c] (80,26.333333333333332) rectangle ++(2,4.69);\definecolor{c}{HTML}{F3E1D9}\fill[c] (80,31.0) rectangle ++(2,4.69);\node[anchor=west,] at (83,33.3) {6};
+\definecolor{c}{HTML}{FAC6AB}\fill[c] (80,35.666666666666664) rectangle ++(2,4.69);\definecolor{c}{HTML}{F59C7D}\fill[c] (80,40.333333333333336) rectangle ++(2,4.69);\definecolor{c}{HTML}{E66B50}\fill[c] (80,45.0) rectangle ++(2,4.69);\node[anchor=west,] at (83,47.3) {9};
+\definecolor{c}{HTML}{CB3A37}\fill[c] (80,49.666666666666664) rectangle ++(2,4.69);\definecolor{c}{HTML}{A30628}\fill[c] (80,54.333333333333336) rectangle ++(2,4.69);\node[anchor=west,] at (83,56.63333333333333) {11};
+\end{tikzpicture}\end{document}

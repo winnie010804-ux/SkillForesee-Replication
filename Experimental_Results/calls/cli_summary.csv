@@ -1,0 +1,11 @@
+arm,V,I,U,decided,lost,gained,switch,changed_repos,symbolic
+original,220,21,1342,241,404,0,0,64,0
+original_plus,276,22,1285,298,347,0,0,61,0
+new_raw,530,37,1016,567,78,0,0,6,0
+full,607,38,938,645,0,0,0,0,69
+no_cross,574,38,971,612,33,0,0,3,69
+no_ast_ext,296,23,1264,319,326,0,0,53,25
+no_template,589,38,956,627,18,0,0,7,0
+no_constraints,531,34,1018,565,80,0,0,27,0
+no_context,607,73,903,680,0,35,0,1,69
+no_crosscheck,608,39,936,647,0,2,0,2,69

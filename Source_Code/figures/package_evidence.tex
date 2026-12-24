@@ -1,0 +1,22 @@
+\documentclass[border=1pt]{standalone}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta}
+\usepackage{fontspec}\setmainfont[BoldFont=texgyretermes-bold.otf]{texgyretermes-regular.otf}
+\begin{document}
+\begin{tikzpicture}[x=1mm,y=1mm,font=\fontsize{8}{9}\selectfont,inner sep=.5pt,>=Stealth]
+\path (0,0) (86,0);
+\node[anchor=west,] at (7,32) {Entry only};
+\node[anchor=west,] at (46,32) {Full package};
+\draw (4,32) circle(.8);\fill (43,32) circle(.8);\draw (25,4)--(81,4);\draw (25.0,4)--++(0,-.8);\node[anchor=center,] at (25.0,1) {70};
+\draw (36.2,4)--++(0,-.8);\node[anchor=center,] at (36.2,1) {80};
+\draw (47.4,4)--++(0,-.8);\node[anchor=center,] at (47.4,1) {90};
+\draw (58.6,4)--++(0,-.8);\node[anchor=center,] at (58.6,1) {100};
+\draw (69.8,4)--++(0,-.8);\node[anchor=center,] at (69.8,1) {110};
+\draw (81.0,4)--++(0,-.8);\node[anchor=center,] at (81.0,1) {120};
+\node[anchor=west,] at (0,23) {Root name hidden};
+\draw[thick] (31.72,23)--(33.96,23);\draw[fill=white] (31.72,23) circle(.85);\fill (33.96,23) circle(.85);\node[anchor=center,] at (31.72,26.5) {76/119};
+\node[anchor=center,] at (33.96,19.5) {78/119};
+\node[anchor=west,] at (0,11) {Root name visible};
+\draw[thick] (69.8,11)--(72.03999999999999,11);\draw[fill=white] (69.8,11) circle(.85);\fill (72.03999999999999,11) circle(.85);\node[anchor=center,] at (69.8,14.5) {110/119};
+\node[anchor=center,] at (72.03999999999999,7.5) {112/119};
+\end{tikzpicture}\end{document}

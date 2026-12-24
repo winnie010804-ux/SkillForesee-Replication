@@ -1,0 +1,20 @@
+\documentclass[border=1pt]{standalone}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta}
+\usepackage{fontspec}\setmainfont[BoldFont=texgyretermes-bold.otf]{texgyretermes-regular.otf}
+\begin{document}
+\begin{tikzpicture}[x=1mm,y=1mm,font=\fontsize{8}{9}\selectfont,inner sep=.5pt,>=Stealth]
+\path (0,0) (86,0);
+\node[anchor=west,] at (0,31.5) {Reason};
+\node[anchor=east,] at (86,31.5) {Count (share)};
+\draw[dashed] (31,2)--(31,28.5);\node[anchor=west,] at (0,26.5) {Missing script};
+\draw[line width=.7pt] (31,26.5)--(63.0,26.5);\fill (63.0,26.5) circle(.8);\node[anchor=east,] at (86,26.5) {656 (69.94\%)};
+\node[anchor=west,] at (0,21.2) {No declaration found};
+\draw[line width=.7pt] (31,21.2)--(36.46341463414634,21.2);\fill (36.46341463414634,21.2) circle(.8);\node[anchor=east,] at (86,21.2) {112 (11.94\%)};
+\node[anchor=west,] at (0,15.9) {Symbolic arguments};
+\draw[line width=.7pt] (31,15.9)--(34.36585365853659,15.9);\fill (34.36585365853659,15.9) circle(.8);\node[anchor=east,] at (86,15.9) {69 (7.36\%)};
+\node[anchor=west,] at (0,10.600000000000001) {Documented omission};
+\draw[line width=.7pt] (31,10.600000000000001)--(32.707317073170735,10.600000000000001);\fill (32.707317073170735,10.600000000000001) circle(.8);\node[anchor=east,] at (86,10.600000000000001) {35 (3.73\%)};
+\node[anchor=west,] at (0,5.300000000000001) {Other parsing limits};
+\draw[line width=.7pt] (31,5.300000000000001)--(34.21951219512195,5.300000000000001);\fill (34.21951219512195,5.300000000000001) circle(.8);\node[anchor=east,] at (86,5.300000000000001) {66 (7.04\%)};
+\end{tikzpicture}\end{document}

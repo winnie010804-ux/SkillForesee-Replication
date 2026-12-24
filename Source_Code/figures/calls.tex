@@ -1,0 +1,24 @@
+\documentclass[border=1pt]{standalone}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta}
+\usepackage{fontspec}\setmainfont[BoldFont=texgyretermes-bold.otf]{texgyretermes-regular.otf}
+\begin{document}
+\begin{tikzpicture}[x=1mm,y=1mm,font=\fontsize{8}{9}\selectfont,inner sep=.5pt,>=Stealth]
+\path (0,0) (86,0);
+\node[anchor=west,] at (7,32) {Original files};
+\node[anchor=west,] at (46,32) {Scripts restored};
+\draw (4,32) circle(.8);\fill (43,32) circle(.8);\draw (25,4)--(81,4);\draw (25.0,4)--++(0,-.8);\node[anchor=center,] at (25.0,1) {0};
+\draw (33.0,4)--++(0,-.8);\node[anchor=center,] at (33.0,1) {100};
+\draw (41.0,4)--++(0,-.8);\node[anchor=center,] at (41.0,1) {200};
+\draw (49.0,4)--++(0,-.8);\node[anchor=center,] at (49.0,1) {300};
+\draw (57.0,4)--++(0,-.8);\node[anchor=center,] at (57.0,1) {400};
+\draw (65.0,4)--++(0,-.8);\node[anchor=center,] at (65.0,1) {500};
+\draw (73.0,4)--++(0,-.8);\node[anchor=center,] at (73.0,1) {600};
+\draw (81.0,4)--++(0,-.8);\node[anchor=center,] at (81.0,1) {700};
+\node[anchor=west,] at (0,23) {Original analysis};
+\draw[thick] (44.28,23)--(48.84,23);\draw[fill=white] (44.28,23) circle(.85);\fill (48.84,23) circle(.85);\node[anchor=center,] at (44.28,26.5) {241 (15.22\%)};
+\node[anchor=center,] at (48.84,19.5) {298 (18.83\%)};
+\node[anchor=west,] at (0,11) {Extended analysis};
+\draw[thick] (70.36,11)--(76.6,11);\draw[fill=white] (70.36,11) circle(.85);\fill (76.6,11) circle(.85);\node[anchor=center,] at (70.36,14.5) {567 (35.82\%)};
+\node[anchor=center,] at (76.6,7.5) {645 (40.75\%)};
+\end{tikzpicture}\end{document}

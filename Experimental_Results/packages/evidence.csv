@@ -1,0 +1,9 @@
+scope,arm,packages,support,hits,with_U
+primary,A,300,119,76,251
+primary,B,300,119,110,251
+primary,C,300,119,79,183
+primary,D,300,119,113,183
+all,A,527,250,201,378
+all,B,527,250,240,378
+all,C,527,250,205,310
+all,D,527,250,244,310

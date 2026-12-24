@@ -1,0 +1,12 @@
+contrast,net,pp,repo_bootstrap_low,high,repositories_changed,min_leave_one_out_pp,max_leave_one_out_pp
+algorithm_raw,326,20.594,13.952,28.093,59,18.535,21.632
+algorithm_plus,347,21.92,15.369,29.312,61,19.896,23.026
+recovery_original,57,3.601,0.263,9.649,5,0.915,3.815
+recovery_extended,78,4.927,0.579,12.413,6,1.634,5.221
+interaction,21,1.327,0.0,3.147,3,0.719,1.406
+full_minus_no_ast_ext,326,20.594,14.045,27.964,53,18.535,21.632
+full_minus_no_cross,33,2.085,0.0,5.689,3,0.58,2.209
+full_minus_no_template,18,1.137,0.25,2.336,7,0.654,1.205
+full_minus_no_constraints,80,5.054,2.768,7.702,27,4.296,5.355
+full_minus_no_context,-35,-2.211,-7.277,0.0,1,-2.343,0.0
+full_minus_no_crosscheck,-2,-0.126,-0.334,0.0,2,-0.134,-0.063

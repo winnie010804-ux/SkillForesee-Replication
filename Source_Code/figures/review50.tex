@@ -1,0 +1,24 @@
+\documentclass[border=1pt]{standalone}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta}
+\usepackage{fontspec}\setmainfont[BoldFont=texgyretermes-bold.otf]{texgyretermes-regular.otf}
+\begin{document}
+\begin{tikzpicture}[x=1mm,y=1mm,font=\fontsize{8}{9}\selectfont,inner sep=.5pt,>=Stealth]
+\path (0,0) (86,0);
+\node[anchor=west,] at (0,42.1) {Defect type};
+\node[anchor=east,] at (86,42.1) {Count (share)};
+\draw[dashed] (31,2)--(31,39.1);\node[anchor=west,] at (0,37.1) {T1 Structure};
+\draw[line width=.7pt] (31,37.1)--(63.0,37.1);\fill (63.0,37.1) circle(.8);\node[anchor=east,] at (86,37.1) {13 (25.00\%)};
+\node[anchor=west,] at (0,31.8) {T2 Resources};
+\draw[line width=.7pt] (31,31.8)--(31.0,31.8);\fill (31.0,31.8) circle(.8);\node[anchor=east,] at (86,31.8) {0 (0.00\%)};
+\node[anchor=west,] at (0,26.5) {T3 Interfaces};
+\draw[line width=.7pt] (31,26.5)--(48.23076923076923,26.5);\fill (48.23076923076923,26.5) circle(.8);\node[anchor=east,] at (86,26.5) {7 (13.46\%)};
+\node[anchor=west,] at (0,21.200000000000003) {T4 Workflow};
+\draw[line width=.7pt] (31,21.200000000000003)--(60.53846153846154,21.200000000000003);\fill (60.53846153846154,21.200000000000003) circle(.8);\node[anchor=east,] at (86,21.200000000000003) {12 (23.08\%)};
+\node[anchor=west,] at (0,15.900000000000002) {T5 Claims};
+\draw[line width=.7pt] (31,15.900000000000002)--(58.07692307692308,15.900000000000002);\fill (58.07692307692308,15.900000000000002) circle(.8);\node[anchor=east,] at (86,15.900000000000002) {11 (21.15\%)};
+\node[anchor=west,] at (0,10.600000000000001) {T6 Discovery};
+\draw[line width=.7pt] (31,10.600000000000001)--(48.23076923076923,10.600000000000001);\fill (48.23076923076923,10.600000000000001) circle(.8);\node[anchor=east,] at (86,10.600000000000001) {7 (13.46\%)};
+\node[anchor=west,] at (0,5.300000000000004) {T7 Permissions};
+\draw[line width=.7pt] (31,5.300000000000004)--(35.92307692307692,5.300000000000004);\fill (35.92307692307692,5.300000000000004) circle(.8);\node[anchor=east,] at (86,5.300000000000004) {2 (3.85\%)};
+\end{tikzpicture}\end{document}

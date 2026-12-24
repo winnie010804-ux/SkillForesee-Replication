@@ -1,0 +1,6 @@
+method,T1_hits,non_T1_hits,hits,alert_pairs,alert_packages
+B0,179,0,179,184,184
+B1,240,1,241,396,336
+B2,240,1,241,401,338
+conservative_B2,240,0,240,266,266
+Ours,240,4,244,261,261

@@ -1,0 +1,28 @@
+{
+  "zenodo": "10.5281/zenodo.21875637",
+  "file": "agent_skills_release.db",
+  "bytes": 44388249600,
+  "blocks": [
+    [
+      29430218752,
+      29463773183
+    ],
+    [
+      31728435200,
+      31761989631
+    ],
+    [
+      35854241792,
+      35887796223
+    ],
+    [
+      39728803840,
+      39762358271
+    ]
+  ],
+  "method": "Physical block sample. Require intact representative SKILL.md records with valid Git blob. Exclude known development repositories, exact and normalized content, and high lexical similarity. One entry per repository, no duplicate test content. All surviving rows reserved. No scoring before freeze.",
+  "near_duplicate": "Jaccard >= 0.80 on normalized word 5-shingle sets, with fixed MinHash candidate search or stronger exact comparison.",
+  "role": "holdout",
+  "seed": "SkillForesee-2027-split-v1",
+  "rank": "sha256(seed + / + blob)"
+}

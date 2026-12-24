@@ -1,0 +1,9 @@
+version,arm,directory_visible,complete_package,packages,known_pairs,hits
+early,A,0,0,300,119,76
+early,B,1,0,300,119,110
+early,C,0,1,300,119,78
+early,D,1,1,300,119,112
+updated,A,0,0,300,119,76
+updated,B,1,0,300,119,110
+updated,C,0,1,300,119,79
+updated,D,1,1,300,119,113

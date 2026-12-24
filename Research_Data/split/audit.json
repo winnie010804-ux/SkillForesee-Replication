@@ -1,0 +1,75 @@
+{
+  "blocks": [
+    {
+      "artifact": 10996,
+      "bad_blob": 1,
+      "block": 0,
+      "intact": 5542,
+      "partial": 1,
+      "sha256": "7e9110c50f294a18d9da6060e7021652567f61035baee172869f06517320c7ec"
+    },
+    {
+      "artifact": 8091,
+      "block": 1,
+      "intact": 3402,
+      "sha256": "e03a4b4799bf86cbbb142d7726aac83877de787b0c4bb35680f289159c895517"
+    },
+    {
+      "artifact": 6362,
+      "block": 2,
+      "intact": 2322,
+      "partial": 2,
+      "sha256": "7b9f612190f992a92523b13ce4244aeedb2a78d63289a17259840c8c3e264513"
+    },
+    {
+      "artifact": 3206,
+      "block": 3,
+      "intact": 1310,
+      "partial": 1,
+      "sha256": "88dbaba7f03c0183b9a176a2c96811696633e09b869d303a915785e21511fa9a"
+    }
+  ],
+  "development": {
+    "annotation_events": 1231,
+    "annotation_repos": 140,
+    "dev_blobs": 18766,
+    "dev_normalized_docs": 18747,
+    "dev_py": 6906,
+    "dev_repos": 11958,
+    "dev_zips": 721,
+    "legacy_repos": 137,
+    "sample_contents": 13000,
+    "sample_occurrences": 29786
+  },
+  "digests": {
+    "dev.norm": "57037171c6fe4bd14976f0f02f1ecb9737b01570b97899d04dfe2f42622dc503",
+    "dev_blobs.txt": "d9fc2e6f1976e6048efd8509d11e0e4c6be33af4b9bb2c2f8925141cc8462926",
+    "dev_repositories.txt": "3da7c6e81ac8bb3661d29cc351b60a8aad1e72fe6bded8e3070c11bd32d9d005",
+    "dev_scripts.txt": "39b4eb09e7cf4e5aa9bb2d69d5149aa929772580346cae03496be8bd73f7164e",
+    "holdout.csv": "27202b6dfe2824ee5fde916a4a88aa79f2ffea561f22d41771c358b6c51a8cf1"
+  },
+  "exclusions": {
+    "blob": 8,
+    "near_duplicate": 370,
+    "normalized": 12,
+    "one_per_repo": 639,
+    "repeated_content": 76,
+    "repository": 5149
+  },
+  "holdout": 6322,
+  "holdout_by_block": {
+    "0": 2971,
+    "1": 1677,
+    "2": 1070,
+    "3": 604
+  },
+  "overlap": {
+    "git_blobs": 0,
+    "jaccard_ge_080": 0,
+    "normalized": 0,
+    "repositories": 0
+  },
+  "plan_sha256": "6c82812d884d7f4bab15a68ac9be9d8fa0a83f5ba3db680add12cbedaff5d89c",
+  "source_repositories": 8370,
+  "status": "sealed_unscored"
+}

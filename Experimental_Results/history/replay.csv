@@ -1,0 +1,9 @@
+group,event_ids,reference,targets,located,matched,post_repair_targets
+G01,H0154,T5,1,1,1,0
+G02,H0155,T5,1,1,1,0
+G03,H0159,T2,1,1,1,0
+G04,H0234;H0699,T2,1,1,0,0
+G05,H0437,T2,4,1,0,0
+G06,H0438,T2,1,1,0,0
+G07,H0439,T2,1,1,0,0
+G08,H0440,T2,1,1,0,0

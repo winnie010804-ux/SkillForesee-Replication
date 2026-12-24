@@ -1,0 +1,4 @@
+comparison,n,agree,disagree,agreement_pct,cohen_kappa
+historical_primary,413,331,82,80.15,0.688041
+expanded_status,1231,827,404,67.18,0.308434
+both_defect_primary,656,616,40,93.90,0.910853

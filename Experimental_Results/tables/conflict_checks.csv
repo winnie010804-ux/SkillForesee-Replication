@@ -1,0 +1,11 @@
+measure,count
+original_parser_checks,21
+original_decided_docs,50
+passed_three_entry_checks,39
+passing_docs_with_conflicts,3
+passing_repos_with_conflicts,3
+passing_conflict_calls,4
+extended_conflicts,38
+extended_conflict_docs,10
+extended_conflict_repos,9
+top_three_repos_conflicts,26

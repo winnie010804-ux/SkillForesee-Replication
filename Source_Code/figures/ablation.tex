@@ -1,0 +1,23 @@
+\documentclass[border=1pt]{standalone}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta}
+\usepackage{fontspec}\setmainfont[BoldFont=texgyretermes-bold.otf]{texgyretermes-regular.otf}
+\begin{document}
+\begin{tikzpicture}[x=1mm,y=1mm,font=\fontsize{8}{9}\selectfont,inner sep=.5pt,>=Stealth]
+\path (0,0) (86,0);
+\node[anchor=west,] at (0,36.8) {Configuration};
+\node[anchor=east,] at (86,36.8) {Calls (change)};
+\draw[dashed] (61,2)--(61,33.8);\node[anchor=center,] at (58,36.8) {645};
+\node[anchor=west,] at (0,31.799999999999997) {Basic AST only};
+\draw[line width=.7pt] (61,31.799999999999997)--(31.008,31.799999999999997);\fill (31.008,31.799999999999997) circle(.8);\node[anchor=east,] at (86,31.799999999999997) {319 (-326)};
+\node[anchor=west,] at (0,26.499999999999996) {No extended constraints};
+\draw[line width=.7pt] (61,26.499999999999996)--(53.64,26.499999999999996);\fill (53.64,26.499999999999996) circle(.8);\node[anchor=east,] at (86,26.499999999999996) {565 (-80)};
+\node[anchor=west,] at (0,21.199999999999996) {No cross-file tracing};
+\draw[line width=.7pt] (61,21.199999999999996)--(57.964,21.199999999999996);\fill (57.964,21.199999999999996) circle(.8);\node[anchor=east,] at (86,21.199999999999996) {612 (-33)};
+\node[anchor=west,] at (0,15.899999999999999) {No template handling};
+\draw[line width=.7pt] (61,15.899999999999999)--(59.344,15.899999999999999);\fill (59.344,15.899999999999999) circle(.8);\node[anchor=east,] at (86,15.899999999999999) {627 (-18)};
+\node[anchor=west,] at (0,10.599999999999998) {No omission check};
+\draw[line width=.7pt] (61,10.599999999999998)--(64.22,10.599999999999998);\fill (64.22,10.599999999999998) circle(.8);\node[anchor=east,] at (86,10.599999999999998) {680 (+35)};
+\node[anchor=west,] at (0,5.299999999999997) {No second matcher};
+\draw[line width=.7pt] (61,5.299999999999997)--(61.184,5.299999999999997);\fill (61.184,5.299999999999997) circle(.8);\node[anchor=east,] at (86,5.299999999999997) {647 (+2)};
+\end{tikzpicture}\end{document}
